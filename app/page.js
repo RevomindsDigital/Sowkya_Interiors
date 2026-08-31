@@ -194,7 +194,7 @@ export default function Home() {
       </div>
 
       <div className="packages_Offered px-[24px] pt-[40px] lg:px-[40px] lg:pt-[60px] xl:px-[60px] xl:pt-[100px]">
-        <h2 className="text-2xl md:text-4xl lg:leading-[54px] font-semibold mb-7 md:mb-9 xl:mb-12 text-center"><span className="text-[#EE2128]">Sowkya Interiors</span> Designing Homes<br /> That Balance Elegance, Comfort, and Timeless Style</h2>
+        <h2 className="text-2xl md:text-4xl lg:leading-[54px] font-semibold mb-7 md:mb-9 xl:mb-12 text-center"><span className="text-[#743f00]">Sowkya Interiors</span> Designing Homes<br /> That Balance Elegance, Comfort, and Timeless Style</h2>
         <div>
           <ul className="flex flex-wrap items-center justify-center gap-[16px] sm:gap-[24px] lg:gap-[33px] xl:gap-[48px]">
             {benifits.map((data, index) => (
@@ -218,15 +218,15 @@ export default function Home() {
           </div>
           <div className="">
             <div className="relative">
-              <h2 className="text-3xl md:text-4xl xl:text-5xl lg:leading-[54px] xl:leading-[60px] font-semibold mb-7 md:mb-9 xl:mb-12">Trusted by <span className="text-[#EE2128]">homeowners and businesses</span> to elevate every corner.</h2>
+              <h2 className="text-3xl md:text-4xl xl:text-5xl lg:leading-[54px] xl:leading-[60px] font-semibold mb-7 md:mb-9 xl:mb-12">Trusted by <span className="text-[#743f00]">homeowners and businesses</span> to elevate every corner.</h2>
               <div className="mb-6 xl:mb-8">
                 <h5 className="text-xl md:text-2xl xl:text-3xl font-semibold border-b pb-1.5 mb-3">Our Values</h5>
                 <ul>
-                  <li className="mb-3"><span className="text-[#ee2128] font-medium">Flawless Execution:</span> Our reputation is built on a commitment to precision and meticulous execution, establishing us as one of the best designers in the region.</li>
-                  <li className="mb-3"><span className="text-[#ee2128] font-medium">Elegant Design Philosophy:</span> Every design we create is a testament to the elegant and sophisticated work we deliver, blending aesthetics with enduring quality.</li>
-                  <li className="mb-3"><span className="text-[#ee2128] font-medium">Smart Space Utilization:</span> We are experts in maximizing the potential of your area. Our innovative approach to space utilization ensures that you experience an unparalleled sense of luxury and openness, regardless of the size of your space.</li>
-                  <li className="mb-3"><span className="text-[#ee2128] font-medium">Client-Centric Integrity:</span> Trust is earned through transparency and honest partnership. We prioritize clear communication, budget adherence, and delivering on our promises, making the client journey as seamless and comfortable as the final result.</li>
-                  <li><span className="text-[#ee2128] font-medium">Respect & Reliability:</span>	We respect your time, investment, and vision. We are a reliable partner, dedicated to meeting timelines and managing resources efficiently, demonstrating professionalism and accountability at every stage.</li>
+                  <li className="mb-3"><span className="text-[#743f00] font-medium">Flawless Execution:</span> Our reputation is built on a commitment to precision and meticulous execution, establishing us as one of the best designers in the region.</li>
+                  <li className="mb-3"><span className="text-[#743f00] font-medium">Elegant Design Philosophy:</span> Every design we create is a testament to the elegant and sophisticated work we deliver, blending aesthetics with enduring quality.</li>
+                  <li className="mb-3"><span className="text-[#743f00] font-medium">Smart Space Utilization:</span> We are experts in maximizing the potential of your area. Our innovative approach to space utilization ensures that you experience an unparalleled sense of luxury and openness, regardless of the size of your space.</li>
+                  <li className="mb-3"><span className="text-[#743f00] font-medium">Client-Centric Integrity:</span> Trust is earned through transparency and honest partnership. We prioritize clear communication, budget adherence, and delivering on our promises, making the client journey as seamless and comfortable as the final result.</li>
+                  <li><span className="text-[#743f00] font-medium">Respect & Reliability:</span>	We respect your time, investment, and vision. We are a reliable partner, dedicated to meeting timelines and managing resources efficiently, demonstrating professionalism and accountability at every stage.</li>
                 </ul>
               </div>
               <div className="mb-6 xl:mb-8">
@@ -242,11 +242,11 @@ export default function Home() {
       </div>
 
       {/* <div className="services_offered px-[24px] py-[34px] lg:px-[40px] lg:py-[60px] xl:px-[60px] xl:py-[0px]">
-        <h5 className="text-3xl md:text-4xl xl:text-5xl font-semibold  mb-7 md:mb-9 xl:mb-12">Services we’re offering to <span className="text-[#EE2128]">Our Customers</span></h5>
+        <h5 className="text-3xl md:text-4xl xl:text-5xl font-semibold  mb-7 md:mb-9 xl:mb-12">Services we’re offering to <span className="text-[#743f00]">Our Customers</span></h5>
         <div className="grid grid-cols-3 xl:grid-cols-4 gap-[16px] xl:gap-[24px] mt-10">
           {servicesProvided.map((service, index) => (
             <div className="bg-[#FFEDD8] rounded-sm p-5 lg:px-6 lg:py-8 relative" key={index}>
-              <h5 className="text-xl lg:text-2xl font-medium text-[#EE2128] pb-2 lg:pb-3">{service.name}</h5>
+              <h5 className="text-xl lg:text-2xl font-medium text-[#743f00] pb-2 lg:pb-3">{service.name}</h5>
               <p className="mb-4">{service.description}</p>
               <div>
                 <span className="px-[8px] py-[6px] lg:px-[9px] lg:py-[7px] rounded-[30px] bg-[#FFAB4B] me-2 inline-block"><FontAwesomeIcon icon={faArrowRight} /></span>
@@ -264,7 +264,7 @@ export default function Home() {
       <div className="why_choose_us px-[24px] pt-[40px] sm:pt-[40px] lg:px-[40px] lg:py-[60px] xl:px-[60px] xl:pt-[100px]">
         <div className="grid grid-cols-2 relative gap-8 xl:gap-10">
           <div className="col-span-2 lg:col-span-1">
-            <h2 className="text-3xl md:text-4xl xl:text-5xl font-bold mb-3 sm:mb-6 lg:mb-9 xl:mb-12 lg:leading-[54px] xl:leading-[60px]">The Difference Between <span className="text-[#EE2128]">Ordinary & Extraordinary</span> Spaces</h2>
+            <h2 className="text-3xl md:text-4xl xl:text-5xl font-bold mb-3 sm:mb-6 lg:mb-9 xl:mb-12 lg:leading-[54px] xl:leading-[60px]">The Difference Between <span className="text-[#743f00]">Ordinary & Extraordinary</span> Spaces</h2>
             <p className="mb-6 sm:mb-9 xl:mb-12 text-lg">As one of Hyderabad's premier interior design studios, we specialize in transforming spaces into luxurious, highly functional environments.</p>
             <ScrollLink to="contactUs" smooth={true} duration={500} ><button className="mb-6 sm:mb-0 uppercase bg-[#FFAB4B] text-[#743F00] font-bold text-sm px-5 py-2 rounded cursor-pointer hover:bg-[#f79c34] transition-all">contact us</button></ScrollLink>
             <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-6 lg:absolute w-full lg:w-4/5 md:py-4 md:pe-4 xl:py-6 xl:pe-6 bg-[#fffbf5] mt-10 md:mt-6 xl:mt-9">
@@ -288,7 +288,7 @@ export default function Home() {
       </div>
 
       <div className="plans_offered px-[24px] pt-[40px] sm:pt-[40px] lg:px-[40px] lg:py-[0px] xl:px-[60px] xl:py-[100px]" id="plans">
-        <h2 className="text-3xl md:text-4xl xl:text-5xl font-bold lg:leading-[54px] xl:leading-[60px] mb-14">Package <span className="text-[#EE2128]">Offers</span></h2>
+        <h2 className="text-3xl md:text-4xl xl:text-5xl font-bold lg:leading-[54px] xl:leading-[60px] mb-14">Package <span className="text-[#743f00]">Offers</span></h2>
         <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-y-13 md:gap-y-15 md:gap-8 gap-4">
           {packageOffered.map((data, index) => (
             <div key={index} className="relative flex flex-col rounded-xl bg-[#ffedd8] bg-clip-border shadow-md">
@@ -313,7 +313,7 @@ export default function Home() {
       </div>
 
       <div className="how_it_works pt-[40px] sm:pt-[40px] lg:py-[60px] xl:py-[0px] md:h-[760px] lg:h-[800px] relative">
-        <h2 className="text-3xl md:text-4xl xl:text-5xl font-bold lg:leading-[54px] xl:leading-[60px] mb-6 lg:ms-[34px] ms-[24px]">How It <span className="text-[#EE2128]">Works</span></h2>
+        <h2 className="text-3xl md:text-4xl xl:text-5xl font-bold lg:leading-[54px] xl:leading-[60px] mb-6 lg:ms-[34px] ms-[24px]">How It <span className="text-[#743f00]">Works</span></h2>
         <div>
           <Image src={howWorks} alt='how_works' className="w-full h-[250px] md:h-[400px] object-cover" />
           <div className="w-full grid grid-cols-2 sm:grid-cols-3 gap-y-9 md:grid-cols-5 mt-6 px-6 md:absolute bottom-[120px] lg:bottom-[135px] xl:bottom-[180px]">
@@ -368,7 +368,7 @@ export default function Home() {
 
       <div className="completed_Projects px-[24px] py-[40px] sm:py-[40px] lg:px-[40px] lg:py-[60px] xl:pt-[10px] xl:pb-[100px] xl:px-[60px] ">
         <div className="flex justify-between items-center mb-6">
-          <h4 className="text-3xl md:text-4xl xl:text-5xl font-bold lg:leading-[54px] xl:leading-[60px]">Spaces Designed by <span className="text-[#EE2128]">Sowkya Interiors</span></h4>
+          <h4 className="text-3xl md:text-4xl xl:text-5xl font-bold lg:leading-[54px] xl:leading-[60px]">Spaces Designed by <span className="text-[#743f00]">Sowkya Interiors</span></h4>
           <div className="hidden lg:block">
             <button className="uppercase bg-[#FFAB4B] text-[#743F00] font-bold text-sm px-8 py-2 rounded cursor-pointer hover:bg-[#f79c34] transition-all">View all</button>
           </div>
@@ -386,7 +386,7 @@ export default function Home() {
                   <Image src={data.clientImg ? data.clientImg : userIcon} alt="user_icon" width={36} height={38} />
                 </div>
                 <div>
-                  <h5 className="font-medium text-md xl:text-lg text-[#EE2128]">{data.clientName} {data?.typeOf}</h5>
+                  <h5 className="font-medium text-md xl:text-lg text-[#743f00]">{data.clientName} {data?.typeOf}</h5>
                   <p className="text-sm xl:text-md text-[#743F00]">{data.location}</p>
                 </div>
               </div>
@@ -408,7 +408,7 @@ export default function Home() {
       </div>
 
       <div className="projects_section px-[24px] pt-[40px] lg:px-[40px] lg:py-[60px] xl:px-[60px] xl:pb-[0px] xl:pt-[100px]" id="ongoingProjects">
-        <h4 className="text-3xl md:text-4xl xl:text-5xl font-bold leading-[45px] md:leading-[54px] xl:leading-[60px] mb-7 xl:mb-10"><span className="text-[#EE2128]">Designs</span> That Speak, <span className="text-[#EE2128]">Projects</span> That Shine</h4>
+        <h4 className="text-3xl md:text-4xl xl:text-5xl font-bold leading-[45px] md:leading-[54px] xl:leading-[60px] mb-7 xl:mb-10"><span className="text-[#743f00]">Designs</span> That Speak, <span className="text-[#743f00]">Projects</span> That Shine</h4>
         <div className="grid grid-cols-2 sm:grid-cols-4 gap-3">
           <div className="relative project_Card h-[350px] sm:h-[582px]">
             <Image src={kitchenClImg} alt="kitchen_img" className=" h-[350px] sm:h-[582px] object-cover rounded-md" />
@@ -478,7 +478,7 @@ export default function Home() {
       </div>
 
       <div className="contactUs px-[24px] py-[40px] lg:px-[40px] md:pt-[0px] lg:pb-[100px] xl:px-[60px] xl:py-[100px]" id="contactUs">
-        <h4 className="text-3xl md:text-4xl xl:text-5xl font-bold lg:leading-[54px] xl:leading-[60px] mb-7 xl:mb-10">Where <span className="text-[#EE2128]">Every Space</span> Tells a <span className="text-[#EE2128]">Happy Story</span></h4>
+        <h4 className="text-3xl md:text-4xl xl:text-5xl font-bold lg:leading-[54px] xl:leading-[60px] mb-7 xl:mb-10">Where <span className="text-[#743f00]">Every Space</span> Tells a <span className="text-[#743f00]">Happy Story</span></h4>
         <div className="grid grid-cols-1 lg:grid-cols-6 gap-6">
           <div className="col-span-1 lg:col-span-2 self-center order-2 lg:order-1">
             <div className="space-y-7 xl:space-y-10">
@@ -487,7 +487,7 @@ export default function Home() {
                   <FontAwesomeIcon icon={faEnvelope} className="text-lg sm:text-2xl text-[#743F00]" />
                 </div>
                 <div>
-                  <p className="text-[#EE2128] font-medium">Mail us</p>
+                  <p className="text-[#743f00] font-medium">Mail us</p>
                   <a href="mailto:info@sowkyainteriors.com" className="font-semibold hover:text-[#eb9d3a]">info@sowkyainteriors.com</a>
                 </div>
               </div>
@@ -496,7 +496,7 @@ export default function Home() {
                   <FontAwesomeIcon icon={faPhone} className="text-lg sm:text-2xl  text-[#743F00]" />
                 </div>
                 <div>
-                  <p className="text-[#EE2128] font-medium">Call us</p>
+                  <p className="text-[#743f00] font-medium">Call us</p>
                   <a href="tel:8142001888" className="font-semibold hover:text-[#eb9d3a]">8142 001 888</a><br/>
                   <a href="tel:8142009888" className="font-semibold hover:text-[#eb9d3a]">8142 009 888</a>
                 </div>
@@ -506,7 +506,7 @@ export default function Home() {
                   <FontAwesomeIcon icon={faLocationArrow} className="text-lg sm:text-2xl text-[#743F00]" />
                 </div>
                 <div>
-                  <p className="text-[#EE2128] font-medium">Address</p>
+                  <p className="text-[#743f00] font-medium">Address</p>
                   <a href="#" className="font-semibold">Sowkya Interiors, <br />Near by LV Prasad Eye Institute, <br /> Behind Prestige Villas, Kismatpur, <br /> Bandlaguda jagir Municipality, <br /> RR – 500086</a>
                 </div>
               </div>

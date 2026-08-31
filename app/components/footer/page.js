@@ -4,6 +4,7 @@ import { Link } from "react-scroll";
 import { FontAwesomeIcon } from "@fortawesome/react-fontawesome";
 import { faXTwitter, faLinkedin, faFacebook, faInstagram } from "@fortawesome/free-brands-svg-icons";
 import logo from '../../../public/images/logo.png'
+import sowkya_logo_2 from '../../../public/images/new_logo/SowkyaInteriors-Logo.svg'
 import Image from "next/image";
 // import { FontAwesomeIcon } from "@fortawesome/react-fontawesome";
 // import { faLinkedin, faXTwitter, faInstagram, faFacebook } from "@fortawesome/free-brands-svg-icons";
@@ -16,17 +17,17 @@ function Footer() {
             <footer className="footer_section">
                 <div className="grid grid-cols-3 gap-5 px-[16px] md:px-[24px] lg:px-[40px] py-[24px] sm:py-[60px] bg-[#ffedd8]">
                     <div className="col-span-4 sm:col-span-3 lg:col-span-1">
-                        <Image src={logo} width={150} alt="footer_logo_img" />
+                        <Image src={sowkya_logo_2} width={350} alt="footer_logo_img" />
                         <h4 className="sm:text-xl mt-4 mb-4 md:mb-0 font-medium">
-                            <span className="text-[#e9242a]"> Sowkya Interiors </span> one of Hyderabad's premier interior design studios, we specialize in transforming spaces into luxurious, highly functional environments.    
+                            <span className="text-[#743f00] font-semibold"> Sowkya Interiors </span> one of Hyderabad's premier interior design studios, we specialize in transforming spaces into luxurious, highly functional environments.    
                         </h4>
                         <div className="pt-12 hidden lg:block">
                             <p className="text-lg follow_us font-medium text-[#743f00] mb-2">FOLLOW US</p>
                             <p className="text-2xl text-[#743f00] space-x-4">
-                                <FontAwesomeIcon icon={faXTwitter} className="hover:text-[#EE2128] cursor-pointer" />
-                                <FontAwesomeIcon icon={faLinkedin} className="hover:text-[#EE2128] cursor-pointer" />
-                                <FontAwesomeIcon icon={faFacebook} className="hover:text-[#EE2128] cursor-pointer" />
-                                <FontAwesomeIcon icon={faInstagram} className="hover:text-[#EE2128] cursor-pointer" />
+                                <FontAwesomeIcon icon={faXTwitter} className="hover:text-[#743f00] cursor-pointer" />
+                                <FontAwesomeIcon icon={faLinkedin} className="hover:text-[#743f00] cursor-pointer" />
+                                <FontAwesomeIcon icon={faFacebook} className="hover:text-[#743f00] cursor-pointer" />
+                                <FontAwesomeIcon icon={faInstagram} className="hover:text-[#743f00] cursor-pointer" />
                             </p>
                         </div>
                     </div>
@@ -61,10 +62,10 @@ function Footer() {
                         <div>
                             <p className="text-md sm:text-lg follow_us font-medium text-[#743f00] mb-2">FOLLOW US</p>
                             <p className="text-lg sm:text-xl lg:text-2xl text-[#743f00] space-x-4">
-                                <FontAwesomeIcon icon={faXTwitter} className="hover:text-[#EE2128] cursor-pointer" />
-                                <FontAwesomeIcon icon={faLinkedin} className="hover:text-[#EE2128] cursor-pointer" />
-                                <FontAwesomeIcon icon={faFacebook} className="hover:text-[#EE2128] cursor-pointer" />
-                                <FontAwesomeIcon icon={faInstagram} className="hover:text-[#EE2128] cursor-pointer" />
+                                <FontAwesomeIcon icon={faXTwitter} className="hover:text-[#743f00] cursor-pointer" />
+                                <FontAwesomeIcon icon={faLinkedin} className="hover:text-[#743f00] cursor-pointer" />
+                                <FontAwesomeIcon icon={faFacebook} className="hover:text-[#743f00] cursor-pointer" />
+                                <FontAwesomeIcon icon={faInstagram} className="hover:text-[#743f00] cursor-pointer" />
                             </p>
                         </div>
                     </div>

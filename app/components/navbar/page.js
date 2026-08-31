@@ -1,7 +1,8 @@
 "use client";
 import { useEffect, useState } from "react";
 import { Link as ScrollLink } from "react-scroll";
-import sowkya_logo from '../../../public/images/logo.png'
+// import sowkya_logo from '../../../public/images/logo.png'
+import sowkya_logo_2 from '../../../public/images/new_logo/SowkyaInteriors-Logo.svg'
 import { FontAwesomeIcon } from "@fortawesome/react-fontawesome";
 import Image from "next/image";
 
@@ -33,7 +34,7 @@ function Navbar() {
                 <div className="mx-[16px] md:mx-[20px] xl:mx-[60px] my-[10px] flex justify-between items-center h-16">
                     {/* Logo */}
                     <div className="text-red-500">
-                        <Image src={sowkya_logo} priority={true} alt='sowkya_projects_logo' className='w-[100px] md:w-[120px]' />
+                        <Image src={sowkya_logo_2} priority={true} alt='sowkya_projects_logo' className='w-[180px] md:w-[250px]' />
                     </div>
 
                     {/* Desktop Menu */}
@@ -62,7 +63,7 @@ function Navbar() {
                 {/* Off-Canvas Menu (Right Side) */}
                 <div className={`fixed top-0 right-0 h-full w-80 bg-[#f7e9e9] shadow-lg transform transition-transform duration-300 ease-in-out z-40 ${isOpen ? 'translate-x-0' : 'translate-x-full'}`}>
                     <div className="p-4 flex justify-between items-center border-b border-[#ef992c]">
-                        <Image src={sowkya_logo} alt='sowkya_projects_logo' className='w-[100px] md:w-[120px]' />
+                        <Image src={sowkya_logo_2} alt='sowkya_projects_logo' className='w-[180px] md:w-[250px]' />
                         <button
                             onClick={() => setIsOpen(false)}
                             aria-label="Close menu"

@@ -3,6 +3,7 @@ import { useEffect, useState } from "react";
 import { Link as ScrollLink } from "react-scroll";
 // import sowkya_logo from '../../../public/images/logo.png'
 import sowkya_logo_2 from '../../../public/images/new_logo/SowkyaInteriors-Logo.svg'
+import sowkya_logo_white from '../../../public/images/new_logo/SowkyaInteriors-white.svg'
 import { FontAwesomeIcon } from "@fortawesome/react-fontawesome";
 import Image from "next/image";
 
@@ -34,7 +35,7 @@ function Navbar() {
                 <div className="mx-[16px] md:mx-[20px] xl:mx-[60px] my-[10px] flex justify-between items-center h-16">
                     {/* Logo */}
                     <div className="text-red-500">
-                        <Image src={sowkya_logo_2} priority={true} alt='sowkya_projects_logo' className='w-[180px] md:w-[250px]' />
+                        <Image src={color > 90 ? sowkya_logo_2 : sowkya_logo_white } priority={true} alt='sowkya_projects_logo' className='w-[180px] md:w-[250px]' />
                     </div>
 
                     {/* Desktop Menu */}

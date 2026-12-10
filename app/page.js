@@ -26,6 +26,7 @@ import ProjectImg_1 from '../public/images/project_1.jpeg'
 import ProjectImg_2 from '../public/images/project_2.jpeg'
 import ProjectImg_3 from '../public/images/project_3.jpeg'
 import ClientProjectDefaultImg from '../public/images/default_client_img.jpeg'
+import ProjectsSection from "./components/projects/page";
 
 // const servicesProvided = [
 //   {
@@ -407,7 +408,7 @@ export default function Home() {
         </div>
       </div>
 
-      <div className="projects_section px-[24px] pt-[40px] lg:px-[40px] lg:py-[60px] xl:px-[60px] xl:pb-[0px] xl:pt-[100px]" id="ongoingProjects">
+      {/* <div className="projects_section px-[24px] pt-[40px] lg:px-[40px] lg:py-[60px] xl:px-[60px] xl:pb-[0px] xl:pt-[100px]" id="ongoingProjects">
         <h4 className="text-3xl md:text-4xl xl:text-5xl font-bold leading-[45px] md:leading-[54px] xl:leading-[60px] mb-7 xl:mb-10"><span className="text-[#743f00]">Designs</span> That Speak, <span className="text-[#743f00]">Projects</span> That Shine</h4>
         <div className="grid grid-cols-2 sm:grid-cols-4 gap-3">
           <div className="relative project_Card h-[350px] sm:h-[582px]">
@@ -475,6 +476,9 @@ export default function Home() {
             <div className="overFlow h-[350px] sm:h-[582px]"></div>
           </div>
         </div>
+      </div> */}
+      <div>
+        <ProjectsSection/>
       </div>
 
       <div className="contactUs px-[24px] py-[40px] lg:px-[40px] md:pt-[0px] lg:pb-[100px] xl:px-[60px] xl:py-[100px]" id="contactUs">
